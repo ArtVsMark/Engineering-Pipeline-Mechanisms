@@ -2,7 +2,7 @@
   "_": "Ряд прогонов конвейера: день → прогон → числа. Ведёт scripts/runs_series.py.",
   "window_days": 90,
   "recount_days": 3,
-  "updated": "2026-12-13T18:54:53+00:00",
+  "updated": "2026-12-14T20:33:53+00:00",
   "days": {
     "2026-09-17": {
       "runs": {
@@ -18003,6 +18003,111 @@
     },
     "2026-12-13": {
       "runs": {
+        "verify-queue": {
+          "runs": 3,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 46,
+          "timed": 3,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "work-plan": {
+          "runs": 3,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 128,
+          "timed": 3,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "automerge": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 113,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "review": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 148,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "drift": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 54,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "rules-inbox": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 16,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "main-red": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 67,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "deps-intercept": {
+          "runs": 1,
+          "red": 1,
+          "cancelled": 0,
+          "seconds": 21,
+          "timed": 1,
+          "red_jobs": {
+            "intercept / intercept": 1
+          },
+          "red_steps": {
+            "intercept / intercept · перехватить сигналы бота": 1
+          },
+          "red_marks": {},
+          "red_whose": {
+            "свой": 1
+          }
+        },
+        "runs-series": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 28,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
         "task-items": {
           "runs": 1,
           "red": 0,
@@ -18024,34 +18129,39 @@
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
-        },
-        "verify-queue": {
+        }
+      },
+      "coverage": 94.5
+    },
+    "2026-12-14": {
+      "runs": {
+        "task-items": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 15,
+          "seconds": 26,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
-        "work-plan": {
+        "hail": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 47,
+          "seconds": 29,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
-        "automerge": {
+        "github_actions in /. - Update #1786932139": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 53,
+          "seconds": 65,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
