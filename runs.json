@@ -2,149 +2,8 @@
   "_": "Ряд прогонов конвейера: день → прогон → числа. Ведёт scripts/runs_series.py.",
   "window_days": 90,
   "recount_days": 3,
-  "updated": "2026-12-18T10:24:31+00:00",
+  "updated": "2026-12-19T09:55:07+00:00",
   "days": {
-    "2026-09-20": {
-      "runs": {
-        "hail": {
-          "runs": 69,
-          "red": 0,
-          "cancelled": 9,
-          "seconds": 935,
-          "timed": 69,
-          "red_jobs": {}
-        },
-        "main-red": {
-          "runs": 75,
-          "red": 0,
-          "cancelled": 1,
-          "seconds": 867,
-          "timed": 75,
-          "red_jobs": {}
-        },
-        "review": {
-          "runs": 18,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 2930,
-          "timed": 18,
-          "red_jobs": {}
-        },
-        "schedules-seen": {
-          "runs": 66,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 367,
-          "timed": 66,
-          "red_jobs": {}
-        },
-        "automerge": {
-          "runs": 115,
-          "red": 0,
-          "cancelled": 54,
-          "seconds": 1580,
-          "timed": 115,
-          "red_jobs": {}
-        },
-        "stuck": {
-          "runs": 66,
-          "red": 0,
-          "cancelled": 9,
-          "seconds": 967,
-          "timed": 66,
-          "red_jobs": {}
-        },
-        "task-items": {
-          "runs": 9,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 990,
-          "timed": 9,
-          "red_jobs": {}
-        },
-        "ci": {
-          "runs": 64,
-          "red": 1,
-          "cancelled": 39,
-          "seconds": 3840,
-          "timed": 64,
-          "red_jobs": {
-            "test": 1,
-            "test-matrix (3.12)": 1,
-            "test-matrix (3.13)": 1,
-            "test-matrix (3.14)": 1,
-            "test-next (3.15)": 1
-          }
-        },
-        "attribution-history": {
-          "runs": 9,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 109,
-          "timed": 9,
-          "red_jobs": {}
-        },
-        "badges": {
-          "runs": 9,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 1758,
-          "timed": 9,
-          "red_jobs": {}
-        },
-        "ci-complete": {
-          "runs": 55,
-          "red": 1,
-          "cancelled": 39,
-          "seconds": 1847,
-          "timed": 55,
-          "red_jobs": {
-            "ci-complete": 1
-          }
-        },
-        "claude": {
-          "runs": 11,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 41,
-          "timed": 11,
-          "red_jobs": {}
-        },
-        "agent-pr": {
-          "runs": 8,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 124,
-          "timed": 8,
-          "red_jobs": {}
-        },
-        "labels-sync": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 12,
-          "timed": 1,
-          "red_jobs": {}
-        },
-        "drift": {
-          "runs": 1,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 14,
-          "timed": 1,
-          "red_jobs": {}
-        },
-        "release": {
-          "runs": 2,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 33,
-          "timed": 2,
-          "red_jobs": {}
-        }
-      },
-      "coverage": 88.6
-    },
     "2026-09-21": {
       "runs": {
         "hail": {
@@ -18359,22 +18218,127 @@
     },
     "2026-12-18": {
       "runs": {
-        "task-items": {
+        "hail": {
+          "runs": 4,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 159,
+          "timed": 4,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "main-red": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 108,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "deps-intercept": {
+          "runs": 2,
+          "red": 2,
+          "cancelled": 0,
+          "seconds": 68,
+          "timed": 2,
+          "red_jobs": {
+            "intercept / intercept": 2
+          },
+          "red_steps": {
+            "intercept / intercept · перехватить сигналы бота": 2
+          },
+          "red_marks": {},
+          "red_whose": {
+            "свой": 2
+          }
+        },
+        "verify-queue": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 42,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "work-plan": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 111,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "automerge": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 32,
+          "seconds": 67,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
-        "hail": {
+        "review": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 221,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "drift": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 75,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "rules-inbox": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 21,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "runs-series": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
           "seconds": 52,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "task-items": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 32,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
@@ -18387,6 +18351,33 @@
           "cancelled": 0,
           "seconds": 48,
           "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        }
+      },
+      "coverage": 94.5
+    },
+    "2026-12-19": {
+      "runs": {
+        "task-items": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 45,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "hail": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 72,
+          "timed": 2,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
