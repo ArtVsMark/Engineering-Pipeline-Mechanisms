@@ -2,184 +2,8 @@
   "_": "Ряд прогонов конвейера: день → прогон → числа. Ведёт scripts/runs_series.py.",
   "window_days": 90,
   "recount_days": 3,
-  "updated": "2026-12-31T11:59:49+00:00",
+  "updated": "2027-01-01T12:20:29+00:00",
   "days": {
-    "2026-10-03": {
-      "runs": {
-        "schedules-seen": {
-          "runs": 73,
-          "red": 0,
-          "cancelled": 1,
-          "seconds": 273,
-          "timed": 73,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "main-red": {
-          "runs": 85,
-          "red": 0,
-          "cancelled": 4,
-          "seconds": 897,
-          "timed": 85,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "hail": {
-          "runs": 75,
-          "red": 0,
-          "cancelled": 16,
-          "seconds": 1469,
-          "timed": 75,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "automerge": {
-          "runs": 145,
-          "red": 1,
-          "cancelled": 76,
-          "seconds": 2650,
-          "timed": 145,
-          "red_jobs": {
-            "automerge / automerge": 1
-          },
-          "red_steps": {
-            "automerge / automerge · двигать очередь": 1
-          },
-          "red_marks": {},
-          "red_whose": {
-            "свой": 1
-          }
-        },
-        "stuck": {
-          "runs": 73,
-          "red": 0,
-          "cancelled": 16,
-          "seconds": 1541,
-          "timed": 73,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "work-plan": {
-          "runs": 73,
-          "red": 0,
-          "cancelled": 20,
-          "seconds": 2819,
-          "timed": 73,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "claude": {
-          "runs": 20,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 68,
-          "timed": 20,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "ci": {
-          "runs": 73,
-          "red": 0,
-          "cancelled": 50,
-          "seconds": 5148,
-          "timed": 73,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "ci-complete": {
-          "runs": 70,
-          "red": 0,
-          "cancelled": 51,
-          "seconds": 4764,
-          "timed": 70,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "agent-pr": {
-          "runs": 11,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 212,
-          "timed": 11,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "review": {
-          "runs": 12,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 7403,
-          "timed": 12,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "badges": {
-          "runs": 6,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 1468,
-          "timed": 6,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "attribution-history": {
-          "runs": 3,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 29,
-          "timed": 3,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "task-items": {
-          "runs": 4,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 94,
-          "timed": 4,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        },
-        "python-next": {
-          "runs": 3,
-          "red": 0,
-          "cancelled": 0,
-          "seconds": 631,
-          "timed": 3,
-          "red_jobs": {},
-          "red_steps": {},
-          "red_marks": {},
-          "red_whose": {}
-        }
-      },
-      "coverage": 92.0
-    },
     "2026-10-04": {
       "runs": {
         "main-red": {
@@ -18094,6 +17918,122 @@
     },
     "2026-12-31": {
       "runs": {
+        "main-red": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 106,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "deps-intercept": {
+          "runs": 2,
+          "red": 2,
+          "cancelled": 0,
+          "seconds": 54,
+          "timed": 2,
+          "red_jobs": {
+            "intercept / intercept": 2
+          },
+          "red_steps": {
+            "intercept / intercept · перехватить сигналы бота": 2
+          },
+          "red_marks": {},
+          "red_whose": {
+            "свой": 2
+          }
+        },
+        "hail": {
+          "runs": 3,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 116,
+          "timed": 3,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "verify-queue": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 57,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "work-plan": {
+          "runs": 2,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 107,
+          "timed": 2,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "automerge": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 54,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "review": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 169,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "drift": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 48,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "rules-inbox": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 19,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
+        "runs-series": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 38,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
         "task-items": {
           "runs": 1,
           "red": 0,
@@ -18105,22 +18045,49 @@
           "red_marks": {},
           "red_whose": {}
         },
+        "github_actions in /. - Update #1840383728": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 67,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        }
+      },
+      "coverage": 94.5
+    },
+    "2027-01-01": {
+      "runs": {
+        "task-items": {
+          "runs": 1,
+          "red": 0,
+          "cancelled": 0,
+          "seconds": 22,
+          "timed": 1,
+          "red_jobs": {},
+          "red_steps": {},
+          "red_marks": {},
+          "red_whose": {}
+        },
         "hail": {
           "runs": 2,
           "red": 0,
           "cancelled": 0,
-          "seconds": 81,
+          "seconds": 59,
           "timed": 2,
           "red_jobs": {},
           "red_steps": {},
           "red_marks": {},
           "red_whose": {}
         },
-        "github_actions in /. - Update #1840383728": {
+        "github_actions in /. - Update #1844306905": {
           "runs": 1,
           "red": 0,
           "cancelled": 0,
-          "seconds": 67,
+          "seconds": 42,
           "timed": 1,
           "red_jobs": {},
           "red_steps": {},
